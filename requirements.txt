@@ -1,0 +1,50 @@
+# Django & Framework
+Django==5.0
+djangorestframework==3.14.0
+django-filter==24.1
+django-cors-headers==4.3.1
+django-extensions==3.2.3
+
+# Authentication OAuth2 & JWT
+django-oauth-toolkit==2.3.0
+djangorestframework-simplejwt==5.3.2
+PyJWT==2.8.1
+cryptography==41.0.7
+
+# Database & ORM
+psycopg2-binary==2.9.9
+
+# Cache & Sessions
+django-redis==5.4.0
+redis==5.0.1
+
+# Async Tasks
+celery==5.3.4
+django-celery-beat==2.5.0
+django-celery-results==2.5.1
+
+# Payments Stripe
+stripe==7.4.0
+
+# Email & Notifications
+django-anymail[sendgrid]==10.2
+
+# Security
+django-ratelimit==4.1.0
+python-decouple==3.8
+
+# Monitoring & Logging
+sentry-sdk==1.38.0
+django-structlog==7.1.0
+
+# Production Server
+gunicorn==21.2.0
+whitenoise==6.6.0
+daphne==4.0.0
+
+# Development & Testing
+pytest==7.4.3
+pytest-django==4.7.0
+pytest-cov==4.1.0
+factory-boy==3.3.0
+responses==0.24.1
