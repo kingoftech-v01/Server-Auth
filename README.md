@@ -22,12 +22,14 @@ Serveur d'authentification et de facturation centralisé pour applications SaaS 
 
 ## Stack Technique
 
-- **Framework**: Django 5.0 + Django REST Framework
-- **Base de données**: PostgreSQL 16
-- **Cache**: Redis 7
-- **Tasks async**: Celery
+- **Framework**: Django 5.0 + Django REST Framework 3.14
+- **Base de données**: PostgreSQL 16 (alpine)
+- **Cache / Sessions**: Redis 7 via django-redis
+- **Auth**: `django-oauth-toolkit` (OAuth2) + `djangorestframework-simplejwt` + `PyJWT` (RS256 signing)
+- **Tasks async**: Celery 5.3 + django-celery-beat + django-celery-results
 - **Paiements**: Stripe API
-- **Email**: SendGrid
+- **Email**: SendGrid (optionnel)
+- **Apps Django**: `users`, `organizations`, `billing`, `auth_api`
 
 ## Installation
 
